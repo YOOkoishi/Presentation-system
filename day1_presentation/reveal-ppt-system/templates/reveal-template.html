@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="pandoc">
+  <title>$if(title)$$title$$endif$</title>
+  $if(author)$
+  <meta name="author" content="$author$">
+  $endif$
+  $if(date)$
+  <meta name="dcterms.date" content="$date$">
+  $endif$
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  
+  <!-- Reveal.js CSS -->
+  <link rel="stylesheet" href="$revealjs-url$/dist/reset.css">
+  <link rel="stylesheet" href="$revealjs-url$/dist/reveal.css">
+  <link rel="stylesheet" href="$revealjs-url$/dist/theme/white.css" id="theme">
+  
+  <!-- Syntax highlighting -->
+  
+  <!-- Custom styles -->
+  <style>
+    .reveal {
+      font-family: 'Arial', sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+    }
+
+    .reveal h1, .reveal h2, .reveal h3 {
+      color: #2c3e50;
+      text-transform: none;
+      font-weight: bold;
+    }
+
+    .reveal .slides section {
+      padding: 20px;
+      text-align: left;
+    }
+
+    .reveal .slides {
+      background: #ffffff;
+    }
+
+    .reveal h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.5em;
+      text-align: center;
+    }
+
+    .reveal h2 {
+      font-size: 2em;
+      margin-bottom: 0.5em;
+      text-align: center;
+    }
+
+    .reveal h3 {
+      font-size: 1.5em;
+      margin-bottom: 0.5em;
+    }
+
+    .reveal p {
+      font-size: 1.2em;
+      line-height: 1.5;
+      margin-bottom: 1em;
+    }
+
+    .reveal ul, .reveal ol {
+      display: block;
+      margin-left: 1em;
+      margin-bottom: 1em;
+    }
+
+    .reveal li {
+      margin-bottom: 0.5em;
+    }
+
+    .reveal img {
+      max-width: 100%;
+      height: auto;
+      border: none;
+      box-shadow: none;
+    }
+
+    .reveal code {
+      background-color: #f8f8f8;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+      color: #d63384;
+    }
+
+    .reveal pre {
+      background-color: #2d3748;
+      border-radius: 8px;
+      margin: 1em 0;
+    }
+
+    .reveal pre code {
+      background-color: transparent;
+      color: #e2e8f0;
+      padding: 1em;
+      display: block;
+      font-size: 0.8em;
+      line-height: 1.4;
+    }
+
+    .reveal blockquote {
+      border-left: 4px solid #2c3e50;
+      padding-left: 1em;
+      margin: 1em 0;
+      color: #555555;
+      font-style: italic;
+      background-color: #f8f9fa;
+      padding: 1em;
+      border-radius: 4px;
+    }
+
+    .reveal strong {
+      color: #2c3e50;
+      font-weight: bold;
+    }
+
+    .reveal em {
+      color: #6c757d;
+      font-style: italic;
+    }
+
+    /* Title slide styling */
+    .reveal .title-slide h1 {
+      font-size: 3em;
+      color: #2c3e50;
+    }
+
+    .reveal .title-slide .author {
+      font-size: 1.2em;
+      color: #6c757d;
+      margin-top: 1em;
+    }
+
+    .reveal .title-slide .date {
+      font-size: 1em;
+      color: #6c757d;
+      margin-top: 0.5em;
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+$if(title)$
+<section class="title-slide">
+  <h1>$title$</h1>
+  $if(author)$
+  <p class="author">$author$</p>
+  $endif$
+  $if(date)$
+  <p class="date">$date$</p>
+  $endif$
+</section>
+$endif$
+
+$body$
+    </div>
+  </div>
+
+  <!-- Reveal.js JavaScript -->
+  <script src="$revealjs-url$/dist/reveal.js"></script>
+  <script src="$revealjs-url$/plugin/notes/notes.js"></script>
+  <script src="$revealjs-url$/plugin/highlight/highlight.js"></script>
+  <script src="$revealjs-url$/plugin/search/search.js"></script>
+  <script src="$revealjs-url$/plugin/zoom/zoom.js"></script>
+  
+  <script>
+    Reveal.initialize({
+      hash: true,
+      controls: true,
+      progress: true,
+      center: false,
+      transition: 'slide',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      slideNumber: true,
+      
+      plugins: [ 
+        RevealNotes, 
+        RevealHighlight, 
+        RevealSearch, 
+        RevealZoom 
+      ],
+      
+      // Configure highlight.js
+      highlight: {
+        highlightOnLoad: true
+      }
+    });
+  </script>
+</body>
+</html>

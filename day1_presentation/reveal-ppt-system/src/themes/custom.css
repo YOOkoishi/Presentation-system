@@ -1,0 +1,58 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+}
+
+section {
+    padding: 20px;
+}
+
+.reveal {
+    background: #f5f5f5;
+}
+
+.reveal .slides {
+    background: #ffffff;
+}
+
+.reveal h1 {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+}
+
+.reveal h2 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+.reveal h3 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+.reveal p {
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+.reveal img {
+    max-width: 100%;
+    height: auto;
+}
+
+.reveal code {
+    background-color: #eaeaea;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+.reveal blockquote {
+    border-left: 4px solid #2c3e50;
+    padding-left: 10px;
+    color: #555555;
+}
